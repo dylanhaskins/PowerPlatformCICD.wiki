@@ -85,16 +85,16 @@ Then select your staging environment:
 
 For more details check out [Dylan Haskins](https://dylanhaskins.com/) where we will be documenting this approach in detail.
 
-Part 1 : ALM Fundamentals and Maturity
-Part 2 : Solution Management, Versions and Source Control
-Part 3 : Data and Configuration Management
-Part 4 : Package Deployment
-Part 5 : Configuring Azure DevOps for Continuous Deployment
-Part 6 : PowerApps Portal Deployment
-Part 7 : Azure Companion Apps
-Part 8 : Solution Checker Integration
-Part 9 : Automated Testing of Code
-Part 10 : Automated Testing of UI
+1. ALM Fundamentals and Maturity
+2. Solution Management, Versions and Source Control
+3. Data and Configuration Management
+4. Package Deployment
+5. Configuring Azure DevOps for Continuous Deployment
+6. PowerApps Portal Deployment
+7. Azure Companion Apps
+8. Solution Checker Integration
+9. Automated Testing of Code
+10. Automated Testing of UI
 
 
 And listen to the chat between Eugene, Colin and Nick where they discuss building a set of ALM/DevOps tools for [PowerApps Portals deployments](https://crm.audio/power-apps-portal-alm-with-eugene-van-staden/)
