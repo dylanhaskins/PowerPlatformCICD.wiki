@@ -9,7 +9,7 @@ To kick start this process, just run the Provision.ps1 script
 
 `PS C:\dev> .\Provision.ps1`
 
-![step1](https://user-images.githubusercontent.com/16320095/73050525-0c1ecf00-3ee5-11ea-8f88-6d45dd91e570.png)
+[[images/step1.png]]
 
 This script will install all the Pre-Requisites (git and Azure CLI)
 
