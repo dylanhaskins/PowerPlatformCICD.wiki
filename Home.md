@@ -67,7 +67,6 @@ Then select your staging environment:
 `---- Please Select your Deployment Staging (CI/CD) Environment ------`
 
 ### Final part of setting up
->*we are working on a feature will have the option to create a new instances for both a dev and the staging environments*
 
 1. The new solution gets created in your dev environment
 1. This solution is extracted into your local source and a commit is made to your repo
