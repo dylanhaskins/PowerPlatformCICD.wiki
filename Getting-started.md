@@ -9,7 +9,7 @@ To kick start this process, just run the Provision.ps1 script
 
 `PS C:\dev> .\Provision.ps1`
 
-
+![step1](https://user-images.githubusercontent.com/16320095/73050525-0c1ecf00-3ee5-11ea-8f88-6d45dd91e570.png)
 
 This script will install all the Pre-Requisites (git and Azure CLI)
 
@@ -17,20 +17,21 @@ Once this is done you need to add the name of your Azure DevOps instance
 
 `Enter the name of your Azure DevOps Organization (https://dev.azure.com/<Name>):  `
 
-
+![login](https://user-images.githubusercontent.com/16320095/73050540-15a83700-3ee5-11ea-9195-d99a554cff1f.png)
 
 After logging in and the script picks up your details you can select or create a new project.
 
 `Would you like to [C]reate a new Project or [S]elect and existing one (Default [S]):`  
 
 We will create a new one called **demo1**
+
 `Would you like to [C]reate a new Project or [S]elect and existing one (Default [S]): C`
 
 `Please enter the Name of the Project you wish to Create: demo1   `
 
-Our project is now set up
+Our project has been set up
 
-
+![project](https://user-images.githubusercontent.com/16320095/73050543-1640cd80-3ee5-11ea-95fb-4b59e088a005.png)
 
 and the next step we will set the name of our repo, which we will call **demorepo**
 
@@ -38,11 +39,13 @@ and the next step we will set the name of our repo, which we will call **demorep
 
 The script creates the new repo and clone the latest version of this template
 
+![repo](https://user-images.githubusercontent.com/16320095/73050545-1640cd80-3ee5-11ea-8daa-6250f37578f0.png)
 
 Now things are getting exciting. In the next step we will connect to our CDS/365 instance:
 
 `Press Enter to Connect to your CDS / D365 Tenant or [Q]uit:`
 
+![login-d365](https://user-images.githubusercontent.com/16320095/73050541-15a83700-3ee5-11ea-9e1a-83c684c130e0.png)
 
 Once connected you need to select the instance you want to connet to
 
@@ -53,6 +56,9 @@ And now you can select either an existing solution in this instance, or create a
 
 `---- Please Select you Development Environment ------ `
 
+![dev-instance](https://user-images.githubusercontent.com/16320095/73050548-16d96400-3ee5-11ea-96f3-cc5214b4f5bc.png)
+
+
 Then select your staging environment:
 
 `---- Please Select your Deployment Staging (CI/CD) Environment ------`
@@ -60,9 +66,17 @@ Then select your staging environment:
 Once this is done the following happens:
 1. The new solution gets created in your dev environment
 1. The solution is exported and extracted into your local source and a commit is made to your repo
-1. A default build is created
-1. A default release definition is created
-1. Library set per environment, Dev and Staging
+1. A default build definition gets created
+
+![build](https://user-images.githubusercontent.com/16320095/73050546-1640cd80-3ee5-11ea-9543-30a96a331353.png)
+
+1. A default release definition gets created
+1. Library set per environment, Dev and Staging gets created
+
+![library](https://user-images.githubusercontent.com/16320095/73050539-15a83700-3ee5-11ea-9be3-f74889efcb1f.png)
+
+
+
 
 # Tools used
 1. [spkl task runner](https://github.com/scottdurow/SparkleXrm/wiki/spkl) - just becasue its the best thing to have in a project 
