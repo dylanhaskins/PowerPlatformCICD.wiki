@@ -101,7 +101,7 @@ From here the script carries on by itself and does a number of things, each of w
 
 In the Pipeline browser windows you will see the newly created pipeline running the automated build for our “Initial Commit”
 
-_Note : If your view looks slightly different to the screenshots here it would be because we have enabled the Preview feature for [Multi-Stage pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/get-started/multi-stage-pipelines-experience?view=azure-devops), which changes the way pipelines are viewed and gives greater flexibility for pipelines. You can enable this from the Preview Features menu on the top right in Azure DevOps_
+> _Note : If your view looks slightly different to the screenshots here it would be because we have enabled the Preview feature for [Multi-Stage pipelines](https://docs.microsoft.com/en-us/azure/devops/pipelines/get-started/multi-stage-pipelines-experience?view=azure-devops), which changes the way pipelines are viewed and gives greater flexibility for pipelines. You can enable this from the Preview Features menu on the top right in Azure DevOps_
 
 ![](https://dylanhaskins.com/wp-content/uploads/2020/01/image-23.png)
 
