@@ -19,11 +19,11 @@ To get going with the Framework all you need is the following :
 *   You will also need a Power Apps / Dynamics 365 Development environment ([Create one via the Power Platform Admin centre](https://admin.powerplatform.microsoft.com/environments))
 *   Additionally you will need a Power Apps / Dynamics 365 environment that will be used to Continuously Deploy your solutions to. We prefer to have a seperate “Deployment Staging” environment as we will be continuously deploying automatically, from there we can have an approval step to deploy to additional environments like Test, Pre-Production and Production. ([Create one via the Power Platform Admin centre](https://admin.powerplatform.microsoft.com/environments))
 
-_Side Note : Creating these additional environments has become a lot simpler with the introduction of [capacity based instances in the Power Platform](https://docs.microsoft.com/en-us/power-platform/admin/create-environment#provisioning-a-new-environment), you no longer require a license for each Sandbox / Production environment, only 1Gb of free storage capacity to create an Environment._
+> _Side Note : Creating these additional environments has become a lot simpler with the introduction of [capacity based instances in the Power Platform](https://docs.microsoft.com/en-us/power-platform/admin/create-environment#provisioning-a-new-environment), you no longer require a license for each Sandbox / Production environment, only 1Gb of free storage capacity to create an Environment._
 
 All you need from our source repository listed above, is to download [Provision.ps1](https://github.com/dylanhaskins/PowerPlatformCICD/raw/master/Provision.ps1), this is a self-updating Windows PowerShell script that will automate all of the Provisioning of our Entire Toolkit.
 
-_TL;DR – Run Provision.ps1 in PowerShell and follow the instructions_
+> _TL;DR – Run Provision.ps1 in PowerShell and follow the instructions_
 
 Once you have downloaded [Provision.ps1](https://github.com/dylanhaskins/PowerPlatformCICD/raw/master/Provision.ps1), right click on it and select “Run with PowerShell”
 
@@ -33,7 +33,7 @@ This will launch the Provisioning tool and the Welcome screen / Instructions.
 
 ![](https://dylanhaskins.com/wp-content/uploads/2020/01/image-11-1024x602.png)
 
-_Note : Aside from a few questions asked in the script – Credentials, Git Repository Name etc. this is a fully automated script that performs all of these tasks for you._
+> _Note : Aside from a few questions asked in the script – Credentials, Git Repository Name etc. this is a fully automated script that performs all of these tasks for you._
 
 After pressing “Enter” to continue, the first thing the script will do is check for, and install (if they are missing), the pre-requisites. These are [git for Windows](https://git-scm.com/download/win) and the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/get-started-with-azure-cli?view=azure-cli-latest)
 
@@ -53,7 +53,7 @@ Minimise the browser windows and continue with the PowerShell script.
 
 You will then be asked if you would like to Create a New Project in Azure DevOps or connect to an Existing one. We are going to create a new one called _Power Platform DevOps_.
 
-_Note : The default setting for the new project will apply the SCRUM template and select Git as the source control framework, you can change the template by modifying the PowerShell script._
+> _Note : The default setting for the new project will apply the SCRUM template and select Git as the source control framework, you can change the template by modifying the PowerShell script._
 
 ![](https://dylanhaskins.com/wp-content/uploads/2020/01/image-16.png)
 
