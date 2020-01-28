@@ -1,6 +1,6 @@
 
 
-# In this series we will cover the following topics :
+# We aim to cover the following topics :
 
 * [Part 1 : ALM Fundamentals and Maturity](https://github.com/dylanhaskins/PowerPlatformCICD/wiki/ALM-Fundamentals-and-Maturity)
 * [Part 2 : Our ALM Framework and Provisioning Tool](https://github.com/dylanhaskins/PowerPlatformCICD/wiki/Framework-and-Provisioning-Tool)l
