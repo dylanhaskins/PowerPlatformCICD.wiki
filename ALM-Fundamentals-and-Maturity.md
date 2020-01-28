@@ -39,5 +39,5 @@ The diagram below represents a sample solution layering model against which we h
 
 ![](https://dylanhaskins.com/wp-content/uploads/2020/01/image-1024x616.png)
 
-That concludes Part 1, in [Part 2 : Our ALM Framework and Provisioning Tool](https://dylanhaskins.com/power-platform-devops-part-2-alm-framework-and-provisioning-tool/) we will give you access to our ALM framework and our new Provisioning tool that makes it easy to setup a full ALM process including Continuous Deployment in Azure DevOps.
+That concludes Part 1, in [Part 2 : Our ALM Framework and Provisioning Tool](https://github.com/dylanhaskins/PowerPlatformCICD/wiki/Framework-and-Provisioning-Tool) we will give you access to our ALM framework and our new Provisioning tool that makes it easy to setup a full ALM process including Continuous Deployment in Azure DevOps.
 
